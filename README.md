@@ -1,45 +1,34 @@
-# Hi, I'm Dourayed Glii 👋
+# Dourayed Glii | Computer Engineering
 
-### Computer Engineering Student | AI & Software Engineering Enthusiast
+Final-year Computer Engineering student at **École Nationale Supérieure d’Ingénieurs de Tunis (ENSIT)**, focused on building practical software and AI-powered systems.
 
-I'm a final-year Computer Engineering student at **École Nationale Supérieure d’Ingénieurs de Tunis (ENSIT)**, passionate about building intelligent applications and scalable software solutions.
+I work across **Artificial Intelligence, Machine Learning, backend engineering, and full-stack development**. My projects emphasize reproducible workflows, API integration, model evaluation, and deployment.
 
-My interests include **Artificial Intelligence, Machine Learning, Full-Stack Development, and MLOps**. I enjoy transforming ideas into practical applications, exploring new technologies, and continuously improving my engineering skills.
+## Focus areas
 
-### 🛠️ Technical Skills
+- **AI & ML:** model development, evaluation, inference, ONNX, LLM integration, RAG
+- **Backend:** Python, FastAPI, Flask, REST APIs, Node.js
+- **Frontend:** React, Angular, Ionic, JavaScript, TypeScript, Tailwind CSS
+- **Data:** SQL, SQLite, MongoDB
+- **Engineering:** Docker, GitHub Actions, Git, Linux, testing and CI/CD
 
-- **Programming Languages:** Python, Java, C, C++, JavaScript, PHP
-- **Frontend Development:** React, Angular, Ionic, HTML, CSS, Tailwind CSS
-- **Backend Development:** Flask, FastAPI, Node.js
-- **Databases:** MySQL, MongoDB, SQLite
-- **AI & Machine Learning:** Scikit-learn, Pandas, NumPy, Librosa
-- **Tools & Technologies:** Git, GitHub, Docker, Linux, REST APIs
+## Selected projects
 
-### 🚀 Areas of Interest
+| Project | What it demonstrates |
+|---|---|
+| [Cardio](https://github.com/DOURAYED03/Cardio) | PCG/heart-sound analysis, ML inference, FastAPI services and MLOps |
+| [linkedin-auto-poster](https://github.com/DOURAYED03/linkedin-auto-poster) | AI-assisted content generation and approval-based publishing automation |
+| [portfolio](https://github.com/DOURAYED03/portfolio) | Personal developer portfolio |
+| [Airstruct](https://github.com/DOURAYED03/Airstruct) | Web application project |
 
-- Artificial Intelligence & Machine Learning
-- Intelligent Systems and AI Integration
-- Full-Stack Web & Mobile Development
-- MLOps and Model Deployment
-- Software Architecture and Cloud Technologies
+## Currently interested in
 
-### 📌 What I'm Working On
+AI engineering, intelligent systems, LLM/RAG applications, MLOps, and software engineering opportunities.
 
-- Developing end-to-end machine learning pipelines.
-- Building AI-powered applications and intelligent systems.
-- Designing and implementing full-stack web applications.
-- Exploring deployment, containerization, and production-ready software.
-
-### 🤝 Let's Collaborate
-
-I'm interested in collaborating on innovative software projects, AI-powered applications, and open-source initiatives where I can contribute, learn, and create meaningful solutions.
-
-### 📫 Connect With Me
+## Connect
 
 - **Email:** [dourayedg@gmail.com](mailto:dourayedg@gmail.com)
 - **LinkedIn:** [Glii Dourayed](https://www.linkedin.com/in/glii-dourayed-14047a30b/)
 - **GitHub:** [@DOURAYED03](https://github.com/DOURAYED03)
 
----
-
-*Always learning. Always building. Always improving.* 🚀
+> Building, learning, and improving through practical engineering.
